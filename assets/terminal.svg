@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="550" viewBox="0 0 960 550" role="img" aria-label="Serhat Duran — profile.sh">
+<title>Serhat Duran — Robotik &amp; Yapay Zeka Öğrencisi</title>
+<defs>
+<linearGradient id="torusGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#3fb950"/>
+<stop offset="1" stop-color="#58a6ff"/>
+</linearGradient>
+<linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#e6edf3"/>
+<stop offset="1" stop-color="#3fb950"/>
+</linearGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+<rect width="4" height="1" fill="#ffffff" opacity="0.025"/>
+</pattern>
+<clipPath id="typeClip">
+<rect x="42" y="480" width="0" height="32">
+<animate attributeName="width" from="0" to="483" dur="2.025s" begin="1.2s" fill="freeze" calcMode="discrete" keyTimes="0.000;0.025;0.050;0.075;0.100;0.125;0.150;0.175;0.200;0.225;0.250;0.275;0.300;0.325;0.350;0.375;0.400;0.425;0.450;0.475;0.500;0.525;0.550;0.575;0.600;0.625;0.650;0.675;0.700;0.725;0.750;0.775;0.800;0.825;0.850;0.875;0.900;0.925;0.950;0.975;1.000" values="0.0;12.1;24.2;36.3;48.3;60.4;72.5;84.6;96.7;108.8;120.8;132.9;145.0;157.1;169.2;181.3;193.4;205.4;217.5;229.6;241.7;253.8;265.9;278.0;290.0;302.1;314.2;326.3;338.4;350.5;362.6;374.6;386.7;398.8;410.9;423.0;435.1;447.1;459.2;471.3;483.4"/>
+</rect>
+</clipPath>
+</defs>
+<style>
+text { font-family: 'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',Menlo,monospace; }
+.pr { font-size: 5px; font-weight: 700; fill: #1a7f37; opacity: 0; animation: reveal .25s ease-out forwards; }
+.t0 { fill: #1a7f37; } .t1 { fill: #2ea043; } .t2 { fill: #3fb950; } .t3 { fill: #8ce0a8; } .t4 { fill: #e6ffed; }
+.gl { animation: reveal .25s ease-out forwards, glitch 5s steps(1) infinite; }
+@keyframes reveal { to { opacity: 1; } }
+@keyframes glitch { 0%,93%,100% { transform: none; opacity: 1; } 94% { transform: translateX(6px); opacity: .6; } 96% { transform: translateX(-4px); } 98% { transform: translateX(2px); opacity: .85; } }
+.det { opacity: 0; animation: det 4s ease-in-out 1.8s infinite; }
+@keyframes det { 0% { opacity: 0; } 8%,85% { opacity: 1; } 100% { opacity: 0; } }
+.row { opacity: 0; animation: rowIn .5s ease-out forwards; }
+@keyframes rowIn { from { opacity: 0; transform: translateX(8px); } to { opacity: 1; transform: none; } }
+.k { font-size: 12.5px; fill: #6e7681; }
+.v { font-size: 12.5px; fill: #c9d1d9; font-weight: 600; }
+.lead { stroke: #30363d; stroke-dasharray: 1 4; stroke-width: 1.2; }
+.lbl { font-size: 11px; fill: #6e7681; letter-spacing: 1px; }
+.hdr { font-size: 11px; fill: #3fb950; letter-spacing: 1.5px; font-weight: 700; }
+.pulse { animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+.cursor { animation: blink 1s step-end infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.eye { transform-box: fill-box; transform-origin: center; animation: look 5s ease-in-out infinite; }
+@keyframes look { 0%,40%,100% { transform: none; } 48% { transform: translateX(-2.5px); } 60% { transform: translateX(2.5px); } 70% { transform: none; } 88% { transform: scaleY(1); } 91% { transform: scaleY(.1); } 94% { transform: scaleY(1); } }
+.sweep { animation: sweep 4s linear infinite; }
+@keyframes sweep { from { transform: translateY(0); } to { transform: translateY(360px); } }
+.prompt { font-size: 17px; font-weight: 700; }
+</style>
+<!-- window -->
+<rect x="0.5" y="0.5" width="959" height="549" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 12.5 a12 12 0 0 1 12 -12 h935 a12 12 0 0 1 12 12 v27.5 h-959 z" fill="#161b22"/>
+<line x1="0" y1="40" x2="960" y2="40" stroke="#30363d"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+<text x="480" y="24.5" text-anchor="middle" font-size="12.5" fill="#6e7681">serhat@robotics: ~/<tspan fill="#c9d1d9">profile.sh</tspan> --live</text>
+<g transform="translate(847.6 11)">
+<title>Profile views</title>
+<rect width="94.4" height="19" rx="9.5" fill="#3fb950" fill-opacity=".12" stroke="#3fb950" stroke-opacity=".35"/>
+<g transform="translate(9 4.5)" fill="none" stroke="#3fb950" stroke-width="1.4" stroke-linejoin="round">
+<path d="M0.5 5 Q8 -2.5 15.5 5 Q8 12.5 0.5 5 Z"/>
+<g class="eye"><circle cx="8" cy="5" r="2.6" fill="#3fb950" stroke="none"/><circle cx="9" cy="4" r=".8" fill="#0d1117" stroke="none"/></g>
+</g>
+<text x="31" y="13.3" font-size="10" font-weight="700" fill="#3fb950" letter-spacing="1">29 VIEWS</text>
+</g>
+<!-- left panel: visual -->
+<rect x="20" y="56" width="410" height="400" rx="8" fill="#0b0f14" stroke="#30363d"/>
+<text x="36" y="80" class="hdr">VISUAL.RAW</text>
+<text x="414" y="80" class="lbl" text-anchor="end">ASCII · 96×59</text>
+<line x1="20" y1="92" x2="430" y2="92" stroke="#30363d"/>
+<g>
+<text x="81.0" y="129.2" textLength="180.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.120s" xml:space="preserve">                                              <tspan class="t1">|{?1[)</tspan><tspan class="t2">t</tspan><tspan class="t1">1[(</tspan><tspan class="t2">t|</tspan><tspan class="t1">1}</tspan></text>
+<text x="81.0" y="134.4" textLength="183.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.150s" xml:space="preserve">                                          <tspan class="t1">(1?_--[_[&lt;</tspan>&quot;;<tspan class="t1">--_1{(-</tspan></text>
+<text x="81.0" y="139.8" textLength="198.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.180s" xml:space="preserve">                                      <tspan class="t1">}11[?</tspan>&gt;i:&quot;&quot;&quot;&quot;l<tspan class="t1">(</tspan><tspan class="t2">t</tspan>li&quot;,<tspan class="t1">+_}_)(1][</tspan></text>
+<text x="81.0" y="145.1" textLength="201.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.210s" xml:space="preserve">                                  <tspan class="t1">?</tspan>&gt;<tspan class="t1">??_-+_+-[{)(}</tspan>l&quot;&quot;<tspan class="t1">]+</tspan>&quot;<tspan class="t1">[</tspan>;!lI<tspan class="t1">++[]([]</tspan></text>
+<text x="81.0" y="150.3" textLength="201.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.240s" xml:space="preserve">                                <tspan class="t1">&lt;&lt;+-</tspan>&gt;<tspan class="t1">&lt;_</tspan>l<tspan class="t1">-[+</tspan>i;&quot;:,&quot;<tspan class="t1">?</tspan>i&quot;ii&quot;<tspan class="t1">+</tspan>l!<tspan class="t1">~&lt;</tspan>&gt;!<tspan class="t1">&lt;+}()</tspan></text>
+<text x="81.0" y="155.7" textLength="201.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.270s" xml:space="preserve">                               <tspan class="t1">-?(]</tspan>&gt;<tspan class="t1">]}[}_</tspan>lI:&quot;&quot;&quot;&quot;&quot;::&quot;;:!,&quot;&quot;&quot;&quot;<tspan class="t1">&lt;}_++</tspan>i<tspan class="t1">]</tspan></text>
+<text x="81.0" y="160.9" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.300s" xml:space="preserve">                             <tspan class="t1">]?~</tspan>!!:&gt;<tspan class="t1">~&lt;</tspan>!&quot;&quot;&quot;;<tspan class="t1">~?}}--~</tspan>i!&gt;<tspan class="t1">+</tspan>&gt;i<tspan class="t1">~?+</tspan>!l:i<tspan class="t1">?})}1[</tspan></text>
+<text x="81.0" y="166.3" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.330s" xml:space="preserve">                            <tspan class="t1">+-</tspan>ii<tspan class="t1">_</tspan>&quot;<tspan class="t1">-&lt;~~</tspan>l<tspan class="t1">{</tspan><tspan class="t2">nX</tspan><tspan class="t3">Lmqqm0OmQQOOLQC</tspan><tspan class="t2">cvnr</tspan><tspan class="t1">]</tspan>i&quot;l<tspan class="t1">{{_1</tspan></text>
+<text x="81.0" y="171.6" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.360s" xml:space="preserve">                           <tspan class="t1">-_</tspan>:!<tspan class="t1">?+</tspan>;<tspan class="t1">[??1</tspan><tspan class="t2">Y</tspan><tspan class="t3">0Zq</tspan><tspan class="t4">khaa</tspan><tspan class="t3">b</tspan><tspan class="t4">k</tspan><tspan class="t3">b</tspan><tspan class="t4">hoaoah</tspan><tspan class="t3">q</tspan><tspan class="t4">aW#b</tspan><tspan class="t3">ZL</tspan><tspan class="t2">v</tspan><tspan class="t1">1</tspan>!&gt;<tspan class="t1">[1]</tspan></text>
+<text x="81.0" y="176.8" textLength="210.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.390s" xml:space="preserve">                          <tspan class="t1">?</tspan>il;<tspan class="t1">]</tspan>&gt;,&gt;<tspan class="t1">-}</tspan><tspan class="t2">c</tspan><tspan class="t3">Zpb</tspan><tspan class="t4">bk</tspan><tspan class="t3">b</tspan><tspan class="t4">hkk</tspan><tspan class="t3">b</tspan><tspan class="t4">kaahoo*#&amp;WWM#ah</tspan><tspan class="t3">ZJ</tspan><tspan class="t2">f</tspan><tspan class="t1">~-}[?</tspan></text>
+<text x="81.0" y="182.2" textLength="210.0" lengthAdjust="spacingAndGlyphs" class="pr gl" style="animation-delay:0.420s,4.14s" xml:space="preserve">                          <tspan class="t1">_</tspan>I<tspan class="t1">~&lt;?</tspan>:,<tspan class="t1">-</tspan><tspan class="t2">t</tspan><tspan class="t3">m</tspan><tspan class="t4">kh</tspan><tspan class="t3">dp</tspan><tspan class="t4">b</tspan><tspan class="t3">bdb</tspan><tspan class="t4">hhokho***kk#&amp;WMMWMMo</tspan><tspan class="t3">L</tspan><tspan class="t1">~</tspan>&gt;<tspan class="t1">])[</tspan></text>
+<text x="81.0" y="187.4" textLength="210.0" lengthAdjust="spacingAndGlyphs" class="pr gl" style="animation-delay:0.450s,4.00s" xml:space="preserve">                          <tspan class="t1">~</tspan>l<tspan class="t1">+&lt;</tspan>l:<tspan class="t2">/</tspan><tspan class="t3">m</tspan><tspan class="t4">hk</tspan><tspan class="t3">b</tspan><tspan class="t4">ko*o#&amp;B88@BBW&amp;#</tspan><tspan class="t3">b</tspan><tspan class="t4">*&amp;BM8&amp;WM#o#*</tspan><tspan class="t3">C</tspan>&gt;l<tspan class="t1">-]</tspan></text>
+<text x="81.0" y="192.8" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.480s" xml:space="preserve">                          <tspan class="t1">_</tspan>i&lt;;;<tspan class="t2">r</tspan><tspan class="t4">ak</tspan><tspan class="t3">dd</tspan><tspan class="t4">kh</tspan><tspan class="t2">cv</tspan><tspan class="t3">UL</tspan><tspan class="t2">YuxfX</tspan><tspan class="t3">0C</tspan><tspan class="t4">koM*%8$$$$$$$@B8%</tspan><tspan class="t1">?</tspan>:<tspan class="t1">+</tspan></text>
+<text x="81.0" y="198.1" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.510s" xml:space="preserve">                          <tspan class="t1">_</tspan>il;<tspan class="t1">)</tspan><tspan class="t4">k</tspan><tspan class="t3">pqbO</tspan><tspan class="t2">r</tspan><tspan class="t1">}}</tspan><tspan class="t2">t</tspan><tspan class="t1">1</tspan>&gt;lI<tspan class="t1">&lt;}</tspan><tspan class="t2">nxjY</tspan><tspan class="t4">**#</tspan><tspan class="t3">O</tspan><tspan class="t1">&lt;</tspan>i&quot;&quot;&quot;&quot;&quot;<tspan class="t1">&lt;|</tspan><tspan class="t2">t</tspan><tspan class="t4">o$</tspan><tspan class="t3">w</tspan>l<tspan class="t1">{</tspan></text>
+<text x="81.0" y="203.3" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.540s" xml:space="preserve">                          <tspan class="t1">+</tspan>I!!<tspan class="t2">n</tspan><tspan class="t3">bmwm</tspan><tspan class="t2">X</tspan><tspan class="t3">d</tspan><tspan class="t4">M&amp;M#*#h</tspan><tspan class="t3">dwbdqd</tspan><tspan class="t4">oWB</tspan><tspan class="t3">L0qZ</tspan><tspan class="t2">XY</tspan><tspan class="t3">w</tspan><tspan class="t4">b</tspan><tspan class="t3">p</tspan><tspan class="t4">k</tspan><tspan class="t3">Z</tspan><tspan class="t2">c</tspan><tspan class="t4">Bk</tspan>&quot;<tspan class="t1">}</tspan></text>
+<text x="81.0" y="208.7" textLength="204.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.570s" xml:space="preserve">                           ;<tspan class="t1">~[</tspan><tspan class="t2">x</tspan><tspan class="t3">qwZOpbdO00J</tspan><tspan class="t2">n/j|xcU</tspan><tspan class="t3">Up</tspan><tspan class="t4">#@</tspan><tspan class="t2">f</tspan><tspan class="t1">|1</tspan><tspan class="t2">tX</tspan><tspan class="t3">m</tspan><tspan class="t4">$$Woa*8</tspan><tspan class="t3">p</tspan>&quot;</text>
+<text x="81.0" y="213.9" textLength="204.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.600s" xml:space="preserve">                           &quot;&quot;<tspan class="t1">]</tspan><tspan class="t2">t</tspan><tspan class="t3">Owmqd0U</tspan><tspan class="t1">-</tspan>&quot;&gt;&quot;&quot;&quot;<tspan class="t3">Q</tspan><tspan class="t1">?|</tspan><tspan class="t3">JJJq</tspan><tspan class="t4">#$</tspan><tspan class="t3">d</tspan><tspan class="t2">t</tspan>i<tspan class="t1">[</tspan>&quot;&quot;&quot;I&quot;<tspan class="t2">x</tspan><tspan class="t3">Z</tspan><tspan class="t4">*8</tspan><tspan class="t3">L</tspan>&quot;</text>
+<text x="81.0" y="219.3" textLength="201.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.630s" xml:space="preserve">                          <tspan class="t4">#</tspan><tspan class="t2">vjv</tspan><tspan class="t1">}</tspan><tspan class="t3">OwZ</tspan><tspan class="t4">k</tspan><tspan class="t3">bb</tspan><tspan class="t4">b</tspan><tspan class="t3">qqZZOL</tspan><tspan class="t2">Xu</tspan><tspan class="t3">UQ0mm</tspan><tspan class="t4">o8ok</tspan><tspan class="t3">L</tspan><tspan class="t2">uXYY</tspan><tspan class="t3">QZ</tspan><tspan class="t4">@&amp;&amp;B</tspan><tspan class="t2">/</tspan></text>
+<text x="81.0" y="224.6" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.660s" xml:space="preserve">                         <tspan class="t2">f</tspan><tspan class="t3">J</tspan><tspan class="t4">*#@</tspan><tspan class="t2">jU</tspan><tspan class="t3">pmddbddd</tspan><tspan class="t4">khkkho</tspan><tspan class="t3">bpq0q</tspan><tspan class="t4">#BW*8B#o#8%%%88</tspan><tspan class="t3">Odp</tspan></text>
+<text x="81.0" y="229.8" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.690s" xml:space="preserve">                        <tspan class="t3">p</tspan><tspan class="t2">r</tspan><tspan class="t3">b</tspan><tspan class="t4">h</tspan><tspan class="t3">JQQ</tspan><tspan class="t1">)</tspan><tspan class="t3">bOw</tspan><tspan class="t4">khaaaahh*ak</tspan><tspan class="t3">bJCq</tspan><tspan class="t4">o&amp;B$MoW@@@8&amp;8%@B</tspan><tspan class="t3">0</tspan><tspan class="t1">[</tspan><tspan class="t3">U</tspan></text>
+<text x="81.0" y="235.1" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.720s" xml:space="preserve">                        <tspan class="t4">h</tspan><tspan class="t1">|</tspan><tspan class="t4">#</tspan><tspan class="t3">O</tspan><tspan class="t1">)</tspan><tspan class="t3">J</tspan><tspan class="t4">W</tspan><tspan class="t1">~</tspan><tspan class="t3">O0p</tspan><tspan class="t4">khak*##Mo</tspan><tspan class="t3">bbL</tspan><tspan class="t4">oM</tspan><tspan class="t3">d</tspan><tspan class="t4">oW*%oB#M&amp;@@8%%$</tspan><tspan class="t3">p</tspan><tspan class="t4">a</tspan><tspan class="t3">pC</tspan></text>
+<text x="81.0" y="240.4" textLength="204.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.750s" xml:space="preserve">                         <tspan class="t2">c</tspan><tspan class="t4">h</tspan><tspan class="t1">|</tspan><tspan class="t2">U</tspan><tspan class="t3">bw</tspan><tspan class="t1">]</tspan><tspan class="t3">COd</tspan><tspan class="t4">k</tspan><tspan class="t3">b</tspan><tspan class="t4">#a*aa*</tspan><tspan class="t3">bb</tspan><tspan class="t4">h</tspan><tspan class="t3">Cw</tspan><tspan class="t2">x</tspan><tspan class="t1">)</tspan><tspan class="t3">J</tspan><tspan class="t4">*</tspan><tspan class="t3">q</tspan><tspan class="t2">/</tspan>i<tspan class="t4">#8W#&amp;BBB%$</tspan><tspan class="t2">Y</tspan><tspan class="t3">L</tspan><tspan class="t4">W</tspan></text>
+<text x="81.0" y="245.8" textLength="204.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.780s" xml:space="preserve">                          <tspan class="t3">m</tspan><tspan class="t4">h</tspan><tspan class="t3">w</tspan><tspan class="t4">h</tspan><tspan class="t3">w</tspan><tspan class="t2">Yf</tspan><tspan class="t3">md</tspan><tspan class="t4">a</tspan><tspan class="t3">q</tspan><tspan class="t4">ho#*M*#MMh</tspan><tspan class="t3">pQQJ</tspan><tspan class="t2">YY</tspan><tspan class="t4">oo$$$$&amp;&amp;8%%$</tspan><tspan class="t3">C</tspan><tspan class="t4">kW</tspan></text>
+<text x="81.0" y="251.1" textLength="201.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.810s" xml:space="preserve">                           <tspan class="t3">wqbbq</tspan><tspan class="t1">&lt;</tspan><tspan class="t3">m</tspan><tspan class="t4">k*h</tspan><tspan class="t3">db</tspan><tspan class="t4">hoa</tspan><tspan class="t3">p</tspan><tspan class="t2">zfunzr</tspan><tspan class="t3">mq</tspan><tspan class="t4">WWBoa</tspan><tspan class="t3">pZq</tspan><tspan class="t4">WB%B$$</tspan><tspan class="t3">q</tspan><tspan class="t4">$</tspan></text>
+<text x="81.0" y="256.4" textLength="198.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.840s" xml:space="preserve">                              <tspan class="t3">p </tspan>:<tspan class="t2">Y</tspan><tspan class="t3">q</tspan><tspan class="t4">kaho**</tspan><tspan class="t2">X</tspan><tspan class="t1">1?</tspan><tspan class="t2">x</tspan><tspan class="t3">ZQCJZJL</tspan><tspan class="t2">Xxn</tspan><tspan class="t3">CC</tspan><tspan class="t2">trv</tspan><tspan class="t4">#@$@</tspan><tspan class="t3">w</tspan><tspan class="t4">h</tspan></text>
+<text x="81.0" y="261.6" textLength="195.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.870s" xml:space="preserve">                                 <tspan class="t1">{</tspan><tspan class="t3">Zmbdw</tspan><tspan class="t4">aWok</tspan><tspan class="t3">OJ</tspan><tspan class="t2">j</tspan><tspan class="t1">(</tspan><tspan class="t2">xctjtx</tspan><tspan class="t4">a</tspan><tspan class="t3">q0Qp</tspan><tspan class="t4">aB$@#M</tspan><tspan class="t2">f</tspan></text>
+<text x="81.0" y="266.9" textLength="192.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.900s" xml:space="preserve">                                 &gt;<tspan class="t2">X</tspan><tspan class="t3">QZ</tspan><tspan class="t4">b</tspan><tspan class="t3">pp</tspan><tspan class="t4">kaa*ohh</tspan><tspan class="t3">bmpp</tspan><tspan class="t4">k</tspan><tspan class="t3">pOp</tspan><tspan class="t4">&amp;$$@W&amp;*</tspan><tspan class="t3">m</tspan><tspan class="t2">u</tspan></text>
+<text x="81.0" y="272.3" textLength="189.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.930s" xml:space="preserve">                                 <tspan class="t3">0</tspan><tspan class="t1">1</tspan><tspan class="t2">t</tspan><tspan class="t3">ddOw</tspan><tspan class="t4">a##oho*a</tspan><tspan class="t3">w</tspan><tspan class="t2">X|</tspan><tspan class="t1">[</tspan><tspan class="t2">u</tspan><tspan class="t3">b</tspan><tspan class="t4">*WW%$W</tspan><tspan class="t3">wq</tspan><tspan class="t1">(</tspan></text>
+<text x="81.0" y="277.6" textLength="186.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:0.960s" xml:space="preserve">                                  <tspan class="t3">w</tspan><tspan class="t1">1}</tspan><tspan class="t2">t</tspan><tspan class="t3">0mZUQ</tspan><tspan class="t4">a#*a</tspan><tspan class="t3">bdd</tspan><tspan class="t4">#$$$$$$B</tspan><tspan class="t3">q</tspan><tspan class="t2">jc</tspan><tspan class="t1">}</tspan></text>
+<text x="81.0" y="282.9" textLength="180.0" lengthAdjust="spacingAndGlyphs" class="pr gl" style="animation-delay:0.990s,4.00s" xml:space="preserve">                                  <tspan class="t3">ZdO</tspan><tspan class="t2">nff</tspan><tspan class="t1">)~-</tspan><tspan class="t2">zz/z</tspan><tspan class="t3">Qpd</tspan><tspan class="t4">ka</tspan><tspan class="t3">q</tspan><tspan class="t4">ko</tspan><tspan class="t3">bw</tspan><tspan class="t2">n</tspan>,<tspan class="t1">}</tspan></text>
+<text x="81.0" y="288.1" textLength="180.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.020s" xml:space="preserve">                                  <tspan class="t3">Cwpw0L</tspan><tspan class="t2">cf</tspan><tspan class="t1">~</tspan>I<tspan class="t1">?[}</tspan><tspan class="t2">nj/xXcnj</tspan><tspan class="t1">_</tspan>;:<tspan class="t3">U</tspan><tspan class="t4">$</tspan></text>
+<text x="81.0" y="293.4" textLength="180.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.050s" xml:space="preserve">                                  <tspan class="t3">0pbdppwqp</tspan><tspan class="t2">x</tspan><tspan class="t1">-</tspan>&gt;&quot;&quot;&quot;;i&gt;,&quot;,<tspan class="t1">~(</tspan><tspan class="t3">p</tspan><tspan class="t4">$o</tspan></text>
+<text x="81.0" y="298.8" textLength="177.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.080s" xml:space="preserve">                                 <tspan class="t2">X</tspan><tspan class="t3">mdddddqmqqbdqZJ</tspan><tspan class="t2">Y</tspan><tspan class="t3">CLJOppq</tspan><tspan class="t4">$%</tspan></text>
+<text x="81.0" y="304.1" textLength="177.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.110s" xml:space="preserve">                              <tspan class="t1">&lt;</tspan>&quot;&quot;<tspan class="t2">c</tspan><tspan class="t3">dm</tspan><tspan class="t4">kk</tspan><tspan class="t3">dpppbZ0wdd</tspan><tspan class="t4">k</tspan><tspan class="t3">qZZpwmO</tspan><tspan class="t4">*$B</tspan></text>
+<text x="81.0" y="309.4" textLength="180.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.140s" xml:space="preserve">                             !!l<tspan class="t1">+</tspan><tspan class="t3">J</tspan><tspan class="t4">k</tspan><tspan class="t3">d</tspan><tspan class="t4">kk</tspan><tspan class="t3">dpdqpdbbb</tspan><tspan class="t4">kk</tspan><tspan class="t3">b</tspan><tspan class="t4">oa</tspan><tspan class="t3">bwd</tspan><tspan class="t4">M%@$</tspan><tspan class="t1">[</tspan></text>
+<text x="81.0" y="314.6" textLength="186.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.170s" xml:space="preserve">                            !ill&quot;;<tspan class="t3">Qb</tspan><tspan class="t4">hkhbk</tspan><tspan class="t3">bbbbbbd</tspan><tspan class="t4">bk</tspan><tspan class="t3">bdw</tspan><tspan class="t4">oB%BB$</tspan><tspan class="t1">?</tspan>&quot;<tspan class="t1">~</tspan></text>
+<text x="81.0" y="319.9" textLength="189.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.200s" xml:space="preserve">                           !!!lII&quot;&quot;<tspan class="t2">u</tspan><tspan class="t3">dpdb</tspan><tspan class="t4">kk</tspan><tspan class="t3">bbbbb</tspan><tspan class="t4">khkkkW$B&amp;%B@k</tspan>&quot;,<tspan class="t1">]</tspan></text>
+<text x="81.0" y="325.3" textLength="195.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.230s" xml:space="preserve">                         &gt;!!lllllI&quot;&quot;<tspan class="t1">_</tspan><tspan class="t3">Cqwqdbdbbd</tspan><tspan class="t4">khha&amp;B&amp;#&amp;BB&amp;$</tspan>&quot;&quot;<tspan class="t1">&lt;?{</tspan></text>
+<text x="81.0" y="330.6" textLength="195.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.260s" xml:space="preserve">                     !<tspan class="t1">&lt;</tspan>l&quot;<tspan class="t1">&lt;</tspan>!!i!!llll;&quot;&quot;<tspan class="t3">0ZZwdbbddddbbb</tspan><tspan class="t4">ba&amp;BB8o$</tspan><tspan class="t1">~</tspan>&quot;<tspan class="t1">&lt;</tspan>I<tspan class="t1">[</tspan></text>
+<text x="81.0" y="335.9" textLength="198.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.290s" xml:space="preserve">                  !l!I!!&quot;ii!!!!!l!!lI&quot;&quot;<tspan class="t3">Cm0Zddpwpd</tspan><tspan class="t4">ao#MM8BBM*$</tspan><tspan class="t1">~</tspan>&quot;<tspan class="t1">~_+{</tspan></text>
+<text x="81.0" y="341.1" textLength="207.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.320s" xml:space="preserve">               &gt;il;I!l;!:I<tspan class="t1">&lt;</tspan>l!!i!l!!lll;&quot;<tspan class="t2">x</tspan><tspan class="t3">wQZpbdqb</tspan><tspan class="t4">aa*MM%B8#&amp;$</tspan><tspan class="t1">+</tspan>&quot;&gt;<tspan class="t1">+_-</tspan><tspan class="t2">/</tspan><tspan class="t1">)</tspan>:</text>
+<text x="81.0" y="346.4" textLength="216.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.350s" xml:space="preserve">            i&gt;ii&gt;!;l!!;;I&quot;<tspan class="t1">&lt;</tspan>i!!lllI!&gt;&gt;<tspan class="t1">~?]</tspan>;<tspan class="t1">?</tspan><tspan class="t3">q0Z</tspan><tspan class="t4">a%%#ahh#M8B%#&amp;$</tspan>&quot;&quot;!&gt;<tspan class="t1">]</tspan>&gt;<tspan class="t1">1</tspan><tspan class="t2">tt</tspan>&gt;!<tspan class="t1">_</tspan></text>
+<text x="81.0" y="351.8" textLength="228.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.380s" xml:space="preserve">         <tspan class="t1">&lt;</tspan>&gt;&gt;<tspan class="t1">&lt;&lt;~&lt;</tspan>&gt;il;I;III&quot;!<tspan class="t1">~</tspan>!llliii<tspan class="t1">_-+?1</tspan><tspan class="t2">t</tspan><tspan class="t1">(1</tspan><tspan class="t3">d</tspan><tspan class="t4">#$$$$&amp;WMW%@$%&amp;$$</tspan>&quot;l&gt;<tspan class="t1">_-)~</tspan><tspan class="t2">trX</tspan><tspan class="t1">]+?]-_</tspan></text>
+<text x="81.0" y="357.1" textLength="240.0" lengthAdjust="spacingAndGlyphs" class="pr gl" style="animation-delay:1.410s,4.14s" xml:space="preserve">      <tspan class="t1">&lt;</tspan>&gt;&gt;i!!!l;I!i<tspan class="t1">&lt;&lt;</tspan>iI:,I,&quot;<tspan class="t1">+</tspan>&gt;i<tspan class="t1">&lt;_~-~_)-</tspan>l&quot;&quot;&quot;&quot;<tspan class="t1">[</tspan><tspan class="t4">b%$$$$$$$@@$@$$o</tspan><tspan class="t1">&lt;+</tspan>&lt;i<tspan class="t1">_[{</tspan>&quot;<tspan class="t1">~</tspan>&gt;<tspan class="t1">)[__?[]??-</tspan></text>
+<text x="81.0" y="362.3" textLength="249.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.440s" xml:space="preserve">   <tspan class="t1">~~~~</tspan>&gt;&gt;<tspan class="t1">&lt;~&lt;</tspan>&gt;&gt;<tspan class="t1">&lt;</tspan>i!lli<tspan class="t1">&lt;+&lt;</tspan>l:,&quot;i<tspan class="t1">]_&lt;++]&lt;</tspan>&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;<tspan class="t1">-)</tspan><tspan class="t2">v</tspan><tspan class="t4">%$$$$$@$$$$</tspan>&quot;i<tspan class="t1">{(</tspan><tspan class="t2">|j</tspan><tspan class="t1">{</tspan>&quot;&quot;&quot;<tspan class="t1">[?</tspan>!<tspan class="t1">]---??]?[][</tspan></text>
+<text x="81.0" y="367.6" textLength="258.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.470s" xml:space="preserve"><tspan class="t1">+~&lt;</tspan>&gt;&gt;i!&gt;<tspan class="t1">&lt;&lt;&lt;</tspan>&gt;&lt;<tspan class="t1">&lt;~&lt;&lt;&lt;</tspan>&gt;i!i<tspan class="t1">~_~</tspan>i&quot;&quot;&quot;<tspan class="t1">&lt;-</tspan>i,&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;I<tspan class="t1">?~</tspan><tspan class="t2">c</tspan><tspan class="t4">$$$$$$$o</tspan>,<tspan class="t1">~]</tspan>!<tspan class="t1">{+</tspan>&quot;&quot;&quot;&quot;&quot;&quot;<tspan class="t1">(_}}-__-?]__[]??</tspan></text>
+<text x="81.0" y="372.9" textLength="264.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.500s" xml:space="preserve">&lt;ii<tspan class="t1">&lt;~~&lt;&lt;~</tspan>&gt;&lt;<tspan class="t1">~~~</tspan>&gt;&gt;&gt;&gt;<tspan class="t1">~~&lt;</tspan>il&gt;<tspan class="t1">+__</tspan>:&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;<tspan class="t2">f</tspan><tspan class="t4">$$$M</tspan>&quot;<tspan class="t1">]</tspan>&quot;<tspan class="t1">~</tspan>&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;<tspan class="t1">?}}}?-?-???_+[[{?[</tspan></text>
+<text x="81.0" y="378.3" textLength="267.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.530s" xml:space="preserve">l&gt;&gt;&lt;&gt;<tspan class="t1">&lt;&lt;&lt;~&lt;&lt;&lt;~~_~&lt;~~&lt;&lt;</tspan>&gt;il!<tspan class="t1">~?]?</tspan>&gt;!l;,&quot;&quot;&quot;,&quot;:&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;<tspan class="t1">_</tspan><tspan class="t4">$</tspan><tspan class="t3">O</tspan>&quot;<tspan class="t1">]?</tspan>;&quot;&quot;<tspan class="t1">111{}[[}1}{}}?_-]??_&lt;}[]{-}</tspan></text>
+<text x="81.0" y="383.5" textLength="270.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.560s" xml:space="preserve">&gt;&gt;&lt;<tspan class="t1">&lt;</tspan>&gt;&gt;&gt;<tspan class="t1">&lt;~~&lt;</tspan>&gt;&gt;&gt;&lt;<tspan class="t1">~+_-++~~</tspan>&gt;!i<tspan class="t1">&lt;+-???-[{}]?</tspan>&quot;&quot;:::,&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;<tspan class="t1">~</tspan>:&quot;I;&gt;<tspan class="t1">]{]][[}{[]}{}}[??]???+-1_]-[}</tspan></text>
+<text x="81.0" y="388.8" textLength="273.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.590s" xml:space="preserve">&gt;<tspan class="t1">&lt;</tspan>&lt;&gt;i&gt;<tspan class="t1">&lt;</tspan>&gt;<tspan class="t1">&lt;~&lt;~&lt;</tspan>ilI&lt;<tspan class="t1">~_-?+~+~</tspan>i!&gt;&gt;<tspan class="t1">+-]?--?-[+</tspan>&quot;&quot;&quot;&quot;&quot;,&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;<tspan class="t1">||}1[[]]}[]][}}{{}}[?][?_~+1+]-[}?</tspan></text>
+<text x="81.0" y="394.1" textLength="273.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.620s" xml:space="preserve">&gt;&gt;<tspan class="t1">&lt;~</tspan>&gt;&gt;&gt;i<tspan class="t1">&lt;~_~~~&lt;</tspan>i;I<tspan class="t1">&lt;_?[[_~~+~&lt;&lt;~---??-]}}_~</tspan>&gt;i!<tspan class="t1">&lt;-[-~</tspan>&quot;&quot;&quot;&quot;<tspan class="t1">}</tspan><tspan class="t2">/</tspan><tspan class="t1">}</tspan>&quot;<tspan class="t1">{{}}]][[]]?][[}{}{{{[[]?_+1++_???</tspan></text>
+<text x="81.0" y="399.4" textLength="276.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.650s" xml:space="preserve">&gt;i<tspan class="t1">&lt;&lt;&lt;~</tspan>&gt;il!<tspan class="t1">~_~&lt;_+&lt;</tspan>!&quot;!&gt;<tspan class="t1">_][---_+~+-_--?-?-[]}}}}[?][{)+[]_?</tspan>l&quot;I<tspan class="t1">)[}[}{}]][}}[]}}{{{{}]?+_}~~?-&lt;]?</tspan></text>
+<text x="81.0" y="404.8" textLength="276.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.680s" xml:space="preserve">&lt;<tspan class="t1">~</tspan>!&gt;<tspan class="t1">&lt;</tspan>&gt;<tspan class="t1">&lt;</tspan>&gt;!li<tspan class="t1">+-~&lt;&lt;++</tspan>!&quot;;i<tspan class="t1">+???-_?-++-_????]??]?[[[]]?]}[</tspan>&gt;<tspan class="t1">1[][</tspan>I&quot;<tspan class="t2">/</tspan><tspan class="t1">}}][}}[[][}}[}{}{{}}[?-_+?~-?~&lt;?</tspan></text>
+<text x="81.0" y="410.0" textLength="279.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.710s" xml:space="preserve">,!<tspan class="t1">~</tspan>i<tspan class="t1">&lt;&lt;</tspan>&gt;<tspan class="t1">~</tspan>&gt;!l<tspan class="t1">&lt;~-_</tspan>&gt;<tspan class="t1">~+_</tspan>l:;i<tspan class="t1">_]?]?-_---???[???[[]?][]]]}[[</tspan>I<tspan class="t1">{]}]~</tspan>!<tspan class="t1">-1}{][[[[[}]}[}}}{}{}{[__?]+?-&lt;</tspan>&gt;<tspan class="t1">??</tspan></text>
+<text x="81.0" y="415.3" textLength="279.0" lengthAdjust="spacingAndGlyphs" class="pr" style="animation-delay:1.740s" xml:space="preserve">&quot;&quot;l<tspan class="t1">~</tspan>i<tspan class="t1">&lt;_~~</tspan>i,l&lt;<tspan class="t1">?-~~+~&lt;</tspan>!;:!<tspan class="t1">&lt;-?--??_?----?]?]][[]]]]][[}]_[[[-</tspan>i<tspan class="t1">&lt;{-{}[}}{{}}[{]{}{}1}}}}??]~+~</tspan>I!<tspan class="t1">?_</tspan></text></g>
+<g class="det">
+<rect x="161.7" y="128.7" width="126.5" height="169.4" fill="none" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="161.7" y="112.7" width="78.0" height="16" fill="#3fb950"/>
+<text x="167.7" y="124.2" font-size="10" font-weight="700" fill="#0d1117">serhat 0.99</text>
+</g>
+<g class="sweep"><rect x="21" y="93" width="408" height="2" fill="#3fb950" opacity=".18"/></g>
+<rect x="20" y="92" width="410" height="364" fill="url(#scan)"/>
+<text x="36" y="442" class="lbl">CAM.01 · <tspan fill="#3fb950">YOLO11s</tspan> · 1 object</text>
+<text x="414" y="442" class="lbl" text-anchor="end">● REC</text>
+<!-- right panel: system info -->
+<rect x="446" y="56" width="494" height="400" rx="8" fill="#0b0f14" stroke="#30363d"/>
+<text x="462" y="80" class="hdr">SYSTEM.INFO</text>
+<g transform="translate(844 68)">
+<rect width="80" height="17" rx="8.5" fill="#3fb950" opacity=".14"/>
+<circle class="pulse" cx="12" cy="8.5" r="3.5" fill="#3fb950"/>
+<text x="21" y="12.5" font-size="10" font-weight="700" fill="#3fb950" letter-spacing="1">ONLINE</text>
+</g>
+<line x1="446" y1="92" x2="940" y2="92" stroke="#30363d"/>
+<g class="row" style="animation-delay:0.35s">
+<text x="468" y="134" class="k"><tspan fill="#3fb950">›</tspan> User</text>
+<line x1="508.0" y1="130" x2="818.0" y2="130" class="lead"/>
+<text x="918" y="134" class="v" text-anchor="end">Serhat Duran</text>
+</g>
+<g class="row" style="animation-delay:0.46s">
+<text x="468" y="166" class="k"><tspan fill="#3fb950">›</tspan> Handle</text>
+<line x1="523.0" y1="162" x2="833.0" y2="162" class="lead"/>
+<text x="918" y="166" class="v" text-anchor="end">@Serhatdrn</text>
+</g>
+<g class="row" style="animation-delay:0.57s">
+<text x="468" y="198" class="k"><tspan fill="#3fb950">›</tspan> Role</text>
+<line x1="508.0" y1="194" x2="750.5" y2="194" class="lead"/>
+<text x="918" y="198" class="v" text-anchor="end">Robotics &amp; AI Student</text>
+</g>
+<g class="row" style="animation-delay:0.68s">
+<text x="468" y="230" class="k"><tspan fill="#3fb950">›</tspan> School</text>
+<line x1="523.0" y1="226" x2="758.0" y2="226" class="lead"/>
+<text x="918" y="230" class="v" text-anchor="end">Başkent Üniversitesi</text>
+</g>
+<g class="row" style="animation-delay:0.79s">
+<text x="468" y="262" class="k"><tspan fill="#3fb950">›</tspan> Core.AI</text>
+<line x1="530.5" y1="258" x2="713.0" y2="258" class="lead"/>
+<text x="918" y="262" class="v" text-anchor="end">YOLO11 · OpenCV · Roboflow</text>
+</g>
+<g class="row" style="animation-delay:0.90s">
+<text x="468" y="294" class="k"><tspan fill="#3fb950">›</tspan> Core.HW</text>
+<line x1="530.5" y1="290" x2="683.0" y2="290" class="lead"/>
+<text x="918" y="294" class="v" text-anchor="end">Raspberry Pi 5 · GPIO · Motors</text>
+</g>
+<g class="row" style="animation-delay:1.01s">
+<text x="468" y="326" class="k"><tspan fill="#3fb950">›</tspan> Core.Lang</text>
+<line x1="545.5" y1="322" x2="675.5" y2="322" class="lead"/>
+<text x="918" y="326" class="v" text-anchor="end">Python · JavaScript · C# · Java</text>
+</g>
+<g class="row" style="animation-delay:1.12s">
+<text x="468" y="358" class="k"><tspan fill="#3fb950">›</tspan> Core.Web</text>
+<line x1="538.0" y1="354" x2="728.0" y2="354" class="lead"/>
+<text x="918" y="358" class="v" text-anchor="end">Next.js · Node.js · GSAP</text>
+</g>
+<g class="row" style="animation-delay:1.23s">
+<text x="468" y="390" class="k"><tspan fill="#3fb950">›</tspan> Core.Mobile</text>
+<line x1="560.5" y1="386" x2="728.0" y2="386" class="lead"/>
+<text x="918" y="390" class="v" text-anchor="end">Flutter · Android Studio</text>
+</g>
+<g class="row" style="animation-delay:1.34s">
+<text x="468" y="422" class="k"><tspan fill="#3fb950">›</tspan> Best.mAP50</text>
+<line x1="553.0" y1="418" x2="735.5" y2="418" class="lead"/>
+<text x="918" y="422" class="v" text-anchor="end">89.8% (HETAR · YOLO11s)</text>
+</g>
+<!-- prompt -->
+<rect x="20" y="472" width="920" height="46" rx="8" fill="#161b22" stroke="#30363d"/>
+<g clip-path="url(#typeClip)">
+<text x="44" y="502" class="prompt"><tspan fill="#3fb950">$ </tspan><tspan fill="url(#titleGrad)">Serhat Duran — Robotik &amp; Yapay Zeka Öğrencisi</tspan></text>
+</g>
+<rect class="cursor" x="527.4" y="487" width="9" height="19" fill="#3fb950">
+<animate attributeName="x" from="64.4" to="527.4" dur="2.025s" begin="1.2s" fill="freeze"/>
+</rect>
+</svg>

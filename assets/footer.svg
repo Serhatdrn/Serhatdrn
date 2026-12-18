@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="56" viewBox="0 0 960 56" role="img" aria-label="footer">
+<style>
+text { font-family: 'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',Menlo,monospace; font-size: 13.5px; }
+.cursor { animation: blink 1s step-end infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+</style>
+<rect x="0.5" y="0.5" width="959" height="55" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="34" textLength="494.1" lengthAdjust="spacingAndGlyphs"><tspan fill="#3fb950">serhat@robotics</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#6e7681">$ </tspan><tspan fill="#c9d1d9">exit  # ziyaret ettiğin için teşekkürler 👋</tspan></text>
+<rect class="cursor" x="524.1" y="22" width="8" height="15" fill="#3fb950"/>
+</svg>
