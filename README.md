@@ -63,5 +63,7 @@
 
 <img src="./assets/footer.svg" alt="serhat@robotics:~$ exit" width="100%"/>
 
+<p align="center"><sub>© 2026 Serhat Duran · Tüm hakları saklıdır. Bu profildeki tasarım, görseller ve animasyonlar izinsiz kopyalanamaz, uyarlanamaz ve yapay zekâ eğitiminde kullanılamaz. <a href="./LICENSE">Lisans</a></sub></p>
+
 <!-- profil ziyaret sayacı: görünmez 1x1 piksel; sayı terminal kartının başlığında gösterilir -->
 <img src="https://visitor-badge.laobi.icu/badge?page_id=Serhatdrn.Serhatdrn" alt="" width="1" height="1"/>

@@ -1,11 +1,232 @@
-Copyright (c) 2026 Serhat Duran (@Serhatdrn)
-Tüm hakları saklıdır. / All rights reserved.
+TELİF HAKKI VE KULLANIM YASAĞI BİLDİRİMİ
+COPYRIGHT AND PROHIBITION OF USE NOTICE
 
-Bu depodaki tüm içerik (README, görseller, animasyonlar, 3D model renderları ve
-ekran görüntüleri) Serhat Duran'a aittir. Yazılı izin olmadan kopyalanamaz,
-değiştirilemez, çoğaltılamaz, dağıtılamaz veya başka bir projede kullanılamaz.
+Copyright © 2026 Serhat Duran (GitHub: @Serhatdrn). Tüm hakları saklıdır.
+Copyright © 2026 Serhat Duran (GitHub: @Serhatdrn). All rights reserved.
 
-All content in this repository (README, images, animations, 3D model renders
-and screenshots) is the property of Serhat Duran. It may not be copied,
-modified, reproduced, distributed or used in any other project without prior
-written permission.
+Bu bir açık kaynak lisansı DEĞİLDİR. Bu depo yalnızca görüntülenmek üzere
+yayınlanmıştır. Aşağıda açıkça izin verilmeyen her kullanım yasaktır.
+
+This is NOT an open-source license. This repository is published for viewing
+only. Every use not expressly permitted below is prohibited.
+
+==============================================================================
+                                  TÜRKÇE
+==============================================================================
+
+1. TANIMLAR
+   "Eser": Bu depoda ve bu depodan türeyen her yerde bulunan; README metni,
+   tasarım, düzen ve kurgu, tüm görseller, SVG dosyaları, animasyonlar, 3B model
+   ve renderları, ekran görüntüleri, ASCII portre, renk/yerleşim düzenleri,
+   bunların herhangi bir parçası, sürümü, derlemesi veya kopyası ile Eser'i
+   üretmek için kullanılan ve bu depoda yer almayan kaynak kodlar.
+   "Hak Sahibi": Serhat Duran.
+   "Kullanım": Kopyalama, çoğaltma, indirme yoluyla saklama (GitHub'ın
+   sağladığı olağan görüntüleme hariç), işleme, uyarlama, dağıtma, yayma,
+   temsil, umuma iletme ve her türlü ticari veya ticari olmayan yararlanma.
+
+2. HAK SAHİPLİĞİ
+   Eser, 5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK) ile uluslararası
+   sözleşmeler (Bern Sözleşmesi, TRIPS) kapsamında korunan bir eserdir. Eser
+   üzerindeki tüm mali haklar (işleme, çoğaltma, yayma, temsil, umuma iletim)
+   ve manevi haklar (umuma arz, adın belirtilmesi, eserde değişiklik
+   yapılmasını yasaklama) münhasıran Hak Sahibi'ne aittir.
+
+3. LİSANS VERİLMEMESİ
+   Bu bildirim hiçbir kişiye, açıkça veya zımnen, hiçbir lisans, izin veya
+   hak vermez. Tek istisna, GitHub Hizmet Şartları gereğince Eser'in GitHub
+   arayüzü içinde görüntülenmesi ve GitHub içinde "fork" edilmesidir. Bir
+   fork, bu bildirimde sayılan yasakları kaldırmaz ve fork sahibine Eser
+   üzerinde hiçbir ek hak vermez. Eser'in herkese açık olması, kamuya mal
+   olduğu, serbestçe kullanılabileceği veya kullanım izni verildiği anlamına
+   gelmez.
+
+4. YASAKLAR
+   Hak Sahibi'nin önceden verilmiş, ıslak veya güvenli elektronik imzalı
+   yazılı izni olmadan, doğrudan veya dolaylı olarak, tamamen veya kısmen:
+   a) Eser'i kopyalamak, çoğaltmak, indirip yeniden yayınlamak, başka bir
+      depoda, sitede, profilde, portfolyoda veya üründe kullanmak;
+   b) Eser'i değiştirmek, uyarlamak, çevirmek, yeniden renklendirmek,
+      yeniden düzenlemek veya Eser'den türev eser (işleme) oluşturmak;
+   c) Eser'i şablon, tema veya "ilham" olarak kullanıp onunla esaslı ölçüde
+      benzer (aynı kurgu, kart yapısı, terminal tasarımı, animasyon dizilimi,
+      görsel kimlik) bir eser üretmek veya ürettirmek;
+   d) Eser'i satmak, kiralamak, alt lisanslamak, ticari veya reklam amaçlı
+      kullanmak;
+   e) Eser'i veya herhangi bir parçasını yapay zekâ ya da makine öğrenmesi
+      sistemlerinin eğitimi, ince ayarı (fine-tuning), değerlendirilmesi,
+      vektör/gömme (embedding) üretimi, geri getirme destekli üretim (RAG),
+      veri kümesi oluşturma veya model geliştirme amacıyla kullanmak;
+   f) Eser üzerinde metin ve veri madenciliği (TDM), otomatik kazıma
+      (scraping), toplu indirme veya arşivleme yapmak;
+   g) Eser'i bir yapay zekâ aracına, sohbet botuna, görsel/kod üreticisine
+      girdi (prompt, ek, referans) olarak verip Eser'i yeniden üretmek,
+      başka sözcüklerle/şekillerle yeniden oluşturmak veya Eser'e esaslı
+      ölçüde benzeyen çıktı almak;
+   h) Eser'in üretim yöntemini (görseller, animasyonlar, 3B model, ASCII
+      portre) tersine mühendislikle çıkarıp yeniden oluşturmak;
+   i) Eser'de, dosyaların içinde veya meta verilerinde bulunan telif
+      bildirimlerini, hak sahibi bilgilerini, filigranları veya bu bildirimi
+      silmek, gizlemek, değiştirmek;
+   j) Eser'i Hak Sahibi'ne aitmiş gibi göstermeden veya kendi eseriymiş
+      gibi sunmak.
+
+5. YAPAY ZEKÂ ÇIKTILARI VE TÜREVLER
+   Yöntemi, aracı veya ara adımları ne olursa olsun (insan eliyle, yazılımla
+   veya yapay zekâ ile), Eser kullanılarak ya da Eser'e erişilerek üretilen
+   ve Eser'le esaslı benzerlik taşıyan her çıktı, bu bildirimin 4. maddesi
+   kapsamında izinsiz türev eser sayılır. Bir yapay zekâ aracının araya
+   girmesi, kullanıcının sorumluluğunu ortadan kaldırmaz.
+
+6. METİN VE VERİ MADENCİLİĞİ İSTİSNASINA KARŞI AÇIK SAKLAMA
+   Hak Sahibi, Avrupa Birliği 2019/790 sayılı Direktifinin 4. maddesi ve
+   benzeri düzenlemeler kapsamındaki metin ve veri madenciliği istisnalarına
+   karşı haklarını açıkça ve makine tarafından okunabilir biçimde (bu dosya
+   ve Eser dosyalarına gömülü meta veriler aracılığıyla) saklı tutar.
+
+7. TELİF HAKKI YÖNETİM BİLGİSİ
+   Eser'in dosyalarına gömülü telif ve hak sahipliği bilgileri, FSEK ve
+   uluslararası sözleşmeler kapsamında korunan hak yönetim bilgisidir. Bu
+   bilgilerin silinmesi veya değiştirilmesi, Eser'in kullanımından bağımsız
+   olarak ayrı bir ihlal oluşturur.
+
+8. İZİN TALEBİ
+   Her türlü izin talebi, Hak Sahibi'nin GitHub profilinde yer alan iletişim
+   adresine yazılı olarak yapılmalıdır. Hak Sahibi'nin imzalı yazılı izni
+   dışında hiçbir beyan, sessizlik, gecikme veya davranış izin sayılmaz.
+   Verilen bir izin; yalnızca açıkça yazılan kişi, amaç, süre ve kapsamla
+   sınırlıdır, devredilemez ve her zaman geri alınabilir.
+
+9. İHLAL VE YAPTIRIMLAR
+   Bu bildirimin ihlali halinde Hak Sahibi; ihlalin durdurulmasını ve
+   kaldırılmasını (GitHub ve diğer platformlara DMCA dahil kaldırma
+   bildirimleri), FSEK m.66-70 uyarınca tecavüzün ref'i ve men'i ile maddi ve
+   manevi tazminatı (FSEK m.68 kapsamında rayiç bedelin üç katına kadar
+   bedel dahil), FSEK m.71 kapsamındaki cezai şikâyet haklarını ve diğer tüm
+   yasal yolları kullanma hakkını saklı tutar. İhlalden doğan tüm masraf ve
+   vekâlet ücretleri ihlal edene aittir.
+
+10. UYGULANACAK HUKUK VE YETKİLİ MAHKEME
+   Bu bildirim Türkiye Cumhuriyeti hukukuna tabidir. Uyuşmazlıklarda Ankara
+   Fikri ve Sınai Haklar Hukuk ve Ceza Mahkemeleri ile Ankara İcra Daireleri
+   yetkilidir. Hak Sahibi, ihlal edenin bulunduğu ülkede dava açma hakkını
+   da saklı tutar.
+
+11. DİĞER HÜKÜMLER
+   a) Bu bildirimin herhangi bir hükmünün geçersiz sayılması, diğer
+      hükümlerin geçerliliğini etkilemez.
+   b) Hak Sahibi'nin bir hakkını kullanmaması veya geç kullanması, o haktan
+      vazgeçtiği anlamına gelmez.
+   c) Eser "olduğu gibi" sunulur; hiçbir garanti verilmez.
+   d) Hak Sahibi bu bildirimi dilediği zaman güncelleyebilir; güncel metin
+      bu depodaki LICENSE dosyasıdır.
+   e) Türkçe ve İngilizce metinler arasında çelişki olması halinde Türkçe
+      metin esas alınır.
+
+==============================================================================
+                                  ENGLISH
+==============================================================================
+
+1. DEFINITIONS
+   "Work": the README text, design, layout and arrangement, all images, SVG
+   files, animations, 3D models and renders, screenshots, the ASCII portrait,
+   colour/layout schemes, any part, version, compilation or copy thereof,
+   wherever found, and the source code used to produce them that is not
+   contained in this repository. "Owner": Serhat Duran. "Use": copying,
+   reproducing, storing by download (other than ordinary viewing provided by
+   GitHub), adapting, distributing, publishing, performing, communicating to
+   the public, and any commercial or non-commercial exploitation.
+
+2. OWNERSHIP
+   The Work is protected under Turkish Law No. 5846 on Intellectual and
+   Artistic Works (FSEK) and international treaties (Berne Convention,
+   TRIPS). All economic and moral rights in the Work belong exclusively to
+   the Owner.
+
+3. NO LICENSE
+   This notice grants no licence, permission or right to anyone, expressly or
+   by implication. The sole exception is viewing the Work and forking it
+   within GitHub as required by the GitHub Terms of Service. A fork does not
+   lift any prohibition in this notice and grants its holder no additional
+   rights. Public availability of the Work does not place it in the public
+   domain or imply any permission to use it.
+
+4. PROHIBITIONS
+   Without the Owner's prior, signed (wet-ink or qualified electronic
+   signature) written permission, directly or indirectly, in whole or in
+   part, you may not:
+   a) copy, reproduce, download and republish, or use the Work in any other
+      repository, website, profile, portfolio or product;
+   b) modify, adapt, translate, recolour, rearrange or create derivative
+      works of the Work;
+   c) use the Work as a template, theme or "inspiration" to produce, or have
+      produced, a work substantially similar to it (same arrangement, card
+      structure, terminal design, animation sequencing or visual identity);
+   d) sell, rent, sublicense, or use the Work for commercial or advertising
+      purposes;
+   e) use the Work or any part of it to train, fine-tune, evaluate, embed,
+      index for retrieval-augmented generation (RAG), build datasets for, or
+      otherwise develop any artificial intelligence or machine learning
+      system;
+   f) perform text and data mining (TDM), automated scraping, bulk
+      downloading or archiving of the Work;
+   g) supply the Work to any AI tool, chatbot, image or code generator as
+      input (prompt, attachment, reference) in order to reproduce it,
+      recreate it in other words or forms, or obtain output substantially
+      similar to it;
+   h) reverse-engineer the methods used to produce the Work (images,
+      animations, 3D model, ASCII portrait) in order to recreate it;
+   i) remove, obscure or alter any copyright notice, ownership information,
+      watermark or this notice, whether in the Work, inside its files or in
+      their metadata;
+   j) present the Work as your own or without attribution to the Owner.
+
+5. AI OUTPUTS AND DERIVATIVES
+   Any output produced by using or accessing the Work that is substantially
+   similar to it — regardless of method, tool or intermediate steps (human,
+   software or artificial intelligence) — is an unauthorised derivative work
+   under section 4. The involvement of an AI tool does not relieve the user
+   of liability.
+
+6. EXPRESS RESERVATION AGAINST TEXT AND DATA MINING
+   The Owner expressly reserves all rights against text and data mining
+   exceptions, including under Article 4 of EU Directive 2019/790 and
+   equivalent provisions, in an appropriate machine-readable manner (this
+   file and the metadata embedded in the Work's files).
+
+7. RIGHTS MANAGEMENT INFORMATION
+   The copyright and ownership information embedded in the Work's files is
+   protected rights-management information. Removing or altering it is a
+   separate infringement, independent of any use of the Work.
+
+8. PERMISSION REQUESTS
+   Requests must be made in writing to the contact address on the Owner's
+   GitHub profile. No statement, silence, delay or conduct other than the
+   Owner's signed written permission constitutes permission. Any permission
+   granted is limited to the person, purpose, duration and scope expressly
+   stated, is non-transferable and revocable at any time.
+
+9. INFRINGEMENT
+   The Owner reserves the right to demand cessation and removal (including
+   DMCA and other takedown notices to GitHub and any platform), to seek
+   injunctive relief and damages under FSEK Articles 66-70 (including up to
+   three times the market value under Article 68), to file criminal
+   complaints under FSEK Article 71, and to pursue all other legal remedies.
+   All costs and attorney fees arising from an infringement are borne by the
+   infringer.
+
+10. GOVERNING LAW AND JURISDICTION
+   This notice is governed by the laws of the Republic of Türkiye. The
+   Ankara Intellectual and Industrial Property Civil and Criminal Courts and
+   Ankara Enforcement Offices have jurisdiction. The Owner also reserves the
+   right to bring proceedings in the infringer's country.
+
+11. MISCELLANEOUS
+   a) If any provision is held invalid, the remaining provisions remain in
+      force.
+   b) Failure or delay by the Owner in exercising a right is not a waiver.
+   c) The Work is provided "as is", without warranty of any kind.
+   d) The Owner may update this notice at any time; the current text is the
+      LICENSE file in this repository.
+   e) In case of conflict between the Turkish and English texts, the Turkish
+      text prevails.

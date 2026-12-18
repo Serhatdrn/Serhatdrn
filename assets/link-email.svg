@@ -1,4 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64" role="img" aria-label="E-posta">
+<!-- Copyright © 2026 Serhat Duran (github.com/Serhatdrn). Tüm hakları saklıdır / All rights reserved. Kopyalanamaz, değiştirilemez, yapay zekâ eğitiminde veya veri madenciliğinde kullanılamaz. No copying, modification, AI/ML training or text-and-data mining. TDM reservation: 1. License: https://github.com/Serhatdrn/Serhatdrn/blob/main/LICENSE -->
+<metadata>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:tdm="http://www.w3.org/ns/tdmrep#">
+<rdf:Description rdf:about="">
+<dc:creator>Serhat Duran</dc:creator>
+<dc:rights>Copyright © 2026 Serhat Duran (github.com/Serhatdrn). Tüm hakları saklıdır / All rights reserved. Kopyalanamaz, değiştirilemez, yapay zekâ eğitiminde veya veri madenciliğinde kullanılamaz. No copying, modification, AI/ML training or text-and-data mining. TDM reservation: 1. License: https://github.com/Serhatdrn/Serhatdrn/blob/main/LICENSE</dc:rights>
+<dcterms:rightsHolder>Serhat Duran (@Serhatdrn)</dcterms:rightsHolder>
+<dcterms:license rdf:resource="https://github.com/Serhatdrn/Serhatdrn/blob/main/LICENSE"/>
+<dcterms:dateCopyrighted>2026</dcterms:dateCopyrighted>
+<tdm:reservation>1</tdm:reservation>
+</rdf:Description>
+</rdf:RDF>
+</metadata>
 <title>E-posta — serhatduran126@gmail.com</title>
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
