@@ -70,7 +70,7 @@ text { font-family: 'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation 
 <path d="M0.5 5 Q8 -2.5 15.5 5 Q8 12.5 0.5 5 Z"/>
 <g class="eye"><circle cx="8" cy="5" r="2.6" fill="#3fb950" stroke="none"/><circle cx="9" cy="4" r=".8" fill="#0d1117" stroke="none"/></g>
 </g>
-<text x="31" y="13.3" font-size="10" font-weight="700" fill="#3fb950" letter-spacing="1">116 VIEWS</text>
+<text x="31" y="13.3" font-size="10" font-weight="700" fill="#3fb950" letter-spacing="1">123 VIEWS</text>
 </g>
 <!-- left panel: visual -->
 <rect x="20" y="56" width="410" height="400" rx="8" fill="#0b0f14" stroke="#30363d"/>
